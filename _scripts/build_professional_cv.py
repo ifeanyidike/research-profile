@@ -131,7 +131,7 @@ def build():
     p("<b>VoxCPM2 / vLLM-Omni:</b> Built a test harness for LoRA speech adapters, checked speech-recognition scoring against human recordings, and "
       + link("https://github.com/vllm-project/vllm-omni/issues/6004#issuecomment-6526965322", "reported base, full-adapter and LM-only results upstream") + ".")
     p("<b>Voice-agent evaluation:</b> Sole-author preprints on "
-      + link("https://doi.org/10.5281/zenodo.20548903", "ATR")
+      + link("https://doi.org/10.5281/zenodo.24562516", "ATR")
       + " and Full-Duplex-Bench reproduction, with "
       + link("https://github.com/ifeanyidike/atr-metric", "ATR code") + " and the "
       + link("https://github.com/ifeanyidike/full-duplex-bench-repro", "benchmark code")

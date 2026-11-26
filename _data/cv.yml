@@ -7,7 +7,7 @@ cv:
   image: ""
   summary: >
     AI engineer and applied mathematician.
-    Research focus: evaluation methodology for full-duplex spoken dialogue systems — proposing ATR (Acoustic Turn-over Rate) as a more stable, ASR-free alternative to TOR.
+    Research focus: evaluation methodology for full-duplex spoken dialogue systems, including ATR (Acoustic Turn-over Rate), a VAD-based endpoint rate, and how ASR coverage affects transcript-based overlap metrics.
     First Class Honours in Applied Mathematics (GPA 4.63/5.0), four IEEE publications, one paper under review, 8+ years building production AI systems.
 
   social_networks:
@@ -103,8 +103,8 @@ cv:
         authors:
           - Ifeanyi Dike
         publisher: "Zenodo (2026)"
-        releaseDate: 2026-06-01
-        url: https://doi.org/10.5281/zenodo.20548903
+        releaseDate: 2026-11-26
+        url: https://doi.org/10.5281/zenodo.24562516
 
       - title: "Fast Prediction of Equivalent Model of Installed Patch Antenna Radiation Pattern"
         authors:
